@@ -1,24 +1,12 @@
 @import "tailwindcss";
 @source "./**/*.html";
 
-@font-face {
-  font-family: "Jost";
-  src: url("/fonts/jost-latin-wght-normal.woff2") format("woff2");
-  font-weight: 100 900;
-  font-display: swap;
-}
-@font-face {
-  font-family: "Figtree";
-  src: url("/fonts/figtree-latin-wght-normal.woff2") format("woff2");
-  font-weight: 300 900;
-  font-display: swap;
-}
-@font-face {
-  font-family: "Caveat";
-  src: url("/fonts/caveat-latin-600-normal.woff2") format("woff2");
-  font-weight: 600;
-  font-display: swap;
-}
+@font-face { font-family: "Arcon"; src: url("/fonts/arcon-regular.woff2") format("woff2"); font-weight: 400; font-display: swap; }
+@font-face { font-family: "Avenir"; src: url("/fonts/avenir-light.woff2") format("woff2"); font-weight: 300; font-display: swap; }
+@font-face { font-family: "Avenir"; src: url("/fonts/avenir-roman.woff2") format("woff2"); font-weight: 400; font-display: swap; }
+@font-face { font-family: "Avenir"; src: url("/fonts/avenir-medium.woff2") format("woff2"); font-weight: 500; font-display: swap; }
+@font-face { font-family: "Avenir"; src: url("/fonts/avenir-black.woff2") format("woff2"); font-weight: 800 900; font-display: swap; }
+@font-face { font-family: "Brisa"; src: url("/fonts/brisa.woff2") format("woff2"); font-weight: 400; font-display: swap; }
 
 /* NPBC brand palette (Branding Style Guide) */
 @theme {
@@ -32,10 +20,9 @@
   --color-mist: #dcdde0;        /* Pantone 420 U */
   --color-ink: #231f20;
 
-  /* Arcon (headlines) and Avenir (body) are licensed; Jost and Figtree are the closest free matches. */
-  --font-display: "Jost", "Futura", "Century Gothic", ui-sans-serif, system-ui, sans-serif;
-  --font-sans: "Figtree", "Avenir Next", Avenir, ui-sans-serif, system-ui, sans-serif;
-  --font-script: "Caveat", "Brush Script MT", cursive;
+  --font-display: "Arcon", "Jost", "Futura", "Century Gothic", ui-sans-serif, sans-serif;
+  --font-sans: "Avenir", "Avenir Next", ui-sans-serif, system-ui, sans-serif;
+  --font-script: "Brisa", "Brush Script MT", cursive;
 }
 
 @layer base {
@@ -44,6 +31,10 @@
   h1, h2, h3 { @apply font-display; }
   :focus-visible { @apply outline-2 outline-offset-2 outline-sky; }
 }
+
+/* Arcon ships in a single weight; never fake bold or light. */
+body { font-synthesis: none; }
+h1, h2, h3, .font-display { font-weight: 400; }
 
 @media (prefers-reduced-motion: reduce) {
   html { scroll-behavior: auto; }

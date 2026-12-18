@@ -23,7 +23,7 @@ Copy an `<article>` block in `src/index.html`, add a screenshot to `public/img/p
 
 ## Brand
 
-Colors follow the NPBC Branding Style Guide. Arcon and Avenir are licensed typefaces, so the site uses the free lookalikes Jost (headlines) and Figtree (body), with Caveat for the occasional script accent. Logo usage should follow the guide: don't alter, recolor or place it over busy imagery.
+Colors follow the NPBC Branding Style Guide. Fonts follow the guide: Arcon (headlines), Avenir (body) and Brisa (script accent), subset to woff2 in `public/fonts/`. Logo usage should follow the guide: don't alter, recolor or place it over busy imagery.
 
 ## DNS
 
