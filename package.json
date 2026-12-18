@@ -1,0 +1,21 @@
+{
+  "name": "npbiblechurch.github.io",
+  "version": "1.0.0",
+  "private": true,
+  "description": "software.npbible.church: open source software from New Palestine Bible Church",
+  "license": "MIT",
+  "scripts": {
+    "build:css": "tailwindcss -i src/styles.css -o dist/assets/styles.css --minify",
+    "build:static": "node scripts/build.mjs",
+    "build": "npm run build:static && npm run build:css",
+    "dev": "npm run build:static && tailwindcss -i src/styles.css -o dist/assets/styles.css --watch",
+    "serve": "npx --yes serve dist -l 4173"
+  },
+  "devDependencies": {
+    "@fontsource-variable/figtree": "^5.3.1",
+    "@fontsource-variable/jost": "^5.3.1",
+    "@fontsource/caveat": "^5.3.1",
+    "@tailwindcss/cli": "^4.3.5",
+    "tailwindcss": "^4.3.5"
+  }
+}

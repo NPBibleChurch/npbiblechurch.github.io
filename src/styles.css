@@ -1,0 +1,50 @@
+@import "tailwindcss";
+@source "./**/*.html";
+
+@font-face {
+  font-family: "Jost";
+  src: url("/fonts/jost-latin-wght-normal.woff2") format("woff2");
+  font-weight: 100 900;
+  font-display: swap;
+}
+@font-face {
+  font-family: "Figtree";
+  src: url("/fonts/figtree-latin-wght-normal.woff2") format("woff2");
+  font-weight: 300 900;
+  font-display: swap;
+}
+@font-face {
+  font-family: "Caveat";
+  src: url("/fonts/caveat-latin-600-normal.woff2") format("woff2");
+  font-weight: 600;
+  font-display: swap;
+}
+
+/* NPBC brand palette (Branding Style Guide) */
+@theme {
+  --color-teal: #00718f;        /* Pantone 315 U */
+  --color-teal-dark: #00566d;
+  --color-sky: #00a4e4;         /* Pantone 2995 U */
+  --color-leaf: #50b948;        /* Pantone 361 U */
+  --color-leaf-light: #8cd186;  /* Pantone 361 U 66% */
+  --color-ember: #f68428;       /* Pantone 165 U */
+  --color-peach: #fbb585;       /* Pantone 1565 U */
+  --color-mist: #dcdde0;        /* Pantone 420 U */
+  --color-ink: #231f20;
+
+  /* Arcon (headlines) and Avenir (body) are licensed; Jost and Figtree are the closest free matches. */
+  --font-display: "Jost", "Futura", "Century Gothic", ui-sans-serif, system-ui, sans-serif;
+  --font-sans: "Figtree", "Avenir Next", Avenir, ui-sans-serif, system-ui, sans-serif;
+  --font-script: "Caveat", "Brush Script MT", cursive;
+}
+
+@layer base {
+  html { scroll-behavior: smooth; }
+  body { @apply font-sans text-ink antialiased; }
+  h1, h2, h3 { @apply font-display; }
+  :focus-visible { @apply outline-2 outline-offset-2 outline-sky; }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html { scroll-behavior: auto; }
+}
