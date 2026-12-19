@@ -59,7 +59,7 @@
           <a href="https://github.com/NPBibleChurch" class="rounded-full border border-teal/30 px-6 py-3 font-medium text-teal transition hover:border-teal hover:bg-teal/5">View on GitHub</a>
         </div>
         <dl class="mt-14 grid max-w-2xl grid-cols-3 gap-6 border-t border-mist pt-8">
-          <div><dt class="text-sm text-ink/60">Projects</dt><dd class="font-display text-4xl font-light text-teal">3</dd></div>
+          <div><dt class="text-sm text-ink/60">Projects</dt><dd class="font-display text-4xl font-light text-teal">4</dd></div>
           <div><dt class="text-sm text-ink/60">Licensing fees</dt><dd class="font-display text-4xl font-light text-teal">$0</dd></div>
           <div><dt class="text-sm text-ink/60">Source</dt><dd class="font-display text-4xl font-light text-teal">Open</dd></div>
         </dl>
@@ -161,6 +161,38 @@
             <div class="mt-auto flex flex-wrap gap-3 pt-7">
               <a href="https://github.com/NPBibleChurch/livestream-creator#readme" class="rounded-full bg-teal px-5 py-2.5 text-sm font-medium text-white transition hover:bg-teal-dark">Setup guide</a>
               <a href="https://github.com/NPBibleChurch/livestream-creator" class="rounded-full border border-teal/30 px-5 py-2.5 text-sm font-medium text-teal transition hover:border-teal hover:bg-teal/5">Source on GitHub</a>
+            </div>
+          </div>
+        </article>
+
+        <!-- Sermon Widget -->
+        <article class="flex flex-col overflow-hidden rounded-3xl border border-mist bg-white shadow-sm lg:col-span-2 lg:grid lg:grid-cols-2">
+          <div class="p-6">
+            <div class="overflow-hidden rounded-xl bg-ink p-6 font-mono text-[13px] leading-relaxed text-white/90 shadow-xl" role="img" aria-label="Illustration of two lines of HTML that embed the sermon widget on any website">
+              <p class="text-white/50">&lt;!-- Paste into any website --&gt;</p>
+              <p>&lt;<span class="text-sky">script</span> src="…/widget.js" defer&gt;&lt;/<span class="text-sky">script</span>&gt;</p>
+              <p>&lt;<span class="text-sky">div</span> data-sermon-widget</p>
+              <p class="pl-4">data-channel-id="123456"&gt;&lt;/<span class="text-sky">div</span>&gt;</p>
+              <p class="mt-3"><span class="text-leaf-light">✓</span> Latest sermons from Planning Center</p>
+              <p class="text-white/50">No React, no build step on your site.</p>
+            </div>
+          </div>
+          <div class="flex flex-1 flex-col p-8 lg:pl-2">
+            <div class="flex flex-wrap items-center gap-2">
+              <span class="rounded-full bg-sky/15 px-3 py-1 text-xs font-medium uppercase tracking-wider text-teal-dark">Website embed</span>
+              <span class="rounded-full bg-mist/60 px-3 py-1 text-xs font-medium text-ink/70">JavaScript</span>
+              <span class="rounded-full bg-mist/60 px-3 py-1 text-xs font-medium text-ink/70">MIT</span>
+            </div>
+            <h3 class="mt-4 text-3xl font-medium">Sermon Widget</h3>
+            <p class="mt-3 leading-relaxed text-ink/75">A themable sermon-episodes widget backed by Planning Center Publishing. The widget and the small API that talks to Planning Center deploy together as one Cloudflare Pages project, and your credentials never reach the browser.</p>
+            <ul class="mt-5 space-y-2 text-sm text-ink/70">
+              <li>• Embed on any site with two lines of HTML</li>
+              <li>• Grid and featured layouts, with theming</li>
+              <li>• Credentials stay server-side as encrypted secrets</li>
+            </ul>
+            <div class="mt-auto flex flex-wrap gap-3 pt-7">
+              <a href="https://github.com/NPBibleChurch/sermon-widget#readme" class="rounded-full bg-teal px-5 py-2.5 text-sm font-medium text-white transition hover:bg-teal-dark">Setup guide</a>
+              <a href="https://github.com/NPBibleChurch/sermon-widget" class="rounded-full border border-teal/30 px-5 py-2.5 text-sm font-medium text-teal transition hover:border-teal hover:bg-teal/5">Source on GitHub</a>
             </div>
           </div>
         </article>
